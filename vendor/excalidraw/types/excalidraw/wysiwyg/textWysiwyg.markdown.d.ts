@@ -1,11 +1,7 @@
+import type { TextFormats } from "@excalidraw/element";
 import type App from "../components/App";
 /** Set on the textarea while the preview draws its text. */
 export declare const LIVE_TEXT_PREVIEW_CLASS = "excalidraw-wysiwyg--live-text-preview";
-/**
- * Handles a Markdown style shortcut. Returns `true` when it consumed the
- * event.
- */
-export declare const applyMarkdownShortcut: (event: KeyboardEvent, editable: HTMLTextAreaElement) => boolean;
 /**
  * Handles plain Enter in a list item: starts the next item, or ends the list
  * on an empty one. Returns `true` when it consumed the event.
@@ -20,10 +16,12 @@ export type LiveTextPreview = Readonly<{
 }>;
 /**
  * Creates the live preview for the textarea `editable` (already in the DOM)
- * editing the text element `elementId`.
+ * editing the text element `elementId`. `getTextFormats` returns the
+ * formats of the textarea's current value.
  */
-export declare const createLiveTextPreview: ({ app, editable, elementId, }: {
+export declare const createLiveTextPreview: ({ app, editable, elementId, getTextFormats, }: {
     app: App;
     editable: HTMLTextAreaElement;
     elementId: string;
+    getTextFormats: () => TextFormats;
 }) => LiveTextPreview;

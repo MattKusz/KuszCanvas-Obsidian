@@ -877,9 +877,6 @@ export default {
   BLACKBOARD_DARK_MODE_NAME: "Modo pizarra en tema oscuro",
   BLACKBOARD_DARK_MODE_DESC:
     "En el tema oscuro, el lienzo se muestra como una pizarra, y las formas, líneas, flechas y marcos con estilo descuidado, todos los trazos a mano alzada y el texto con la fuente manuscrita se muestran con textura de tiza. Los rellenos tienen una textura más suave. Los elementos con estilo «arquitecto» y el texto con otras fuentes se mantienen sólidos. Las notas adhesivas conservan sus colores de papel; las imágenes e incrustaciones nunca se ven afectadas. Las exportaciones en tema oscuro también llevan la textura de tiza.<br><b><u>Activado:</u></b> Textura de tiza en tema oscuro<br><b><u>Desactivado:</u></b> Tema oscuro estándar",
-  RENDER_MARKDOWN_IN_TEXT_NAME: "Mostrar Markdown en el texto",
-  RENDER_MARKDOWN_IN_TEXT_DESC:
-    "Muestra Markdown en línea en texto libre, etiquetas de formas y notas adhesivas: <code>**negrita**</code>, <code>*cursiva*</code>, <code>~~tachado~~</code>, <code>==resaltado==</code>, <code>`código`</code>, <code>&lt;u&gt;subrayado&lt;/u&gt;</code>, listas con viñetas o numeradas, citas y tablas. Los encabezados no se muestran. Al editar, Ctrl/Cmd+B, I y U activan o desactivan negrita, cursiva y subrayado. El texto guardado no cambia.<br><b><u>Activado:</u></b> Texto con formato<br><b><u>Desactivado:</u></b> Texto sin formato",
   DEFAULT_OPEN_MODE_NAME: "Modo predeterminado al abrir Excalidraw",
   DEFAULT_OPEN_MODE_DESC:
     "Especifica el modo en que se abre Excalidraw: Normal, Zen o Vista. También puedes configurar este comportamiento a nivel de archivo " +

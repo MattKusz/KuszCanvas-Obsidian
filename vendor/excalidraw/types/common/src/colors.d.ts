@@ -87,6 +87,13 @@ export declare const setColorAlpha: (color: string, alpha: number) => string;
  */
 export declare const colorToHex: (color: string) => string | null;
 /**
+ * KuszCanvas: multiplies the color's RGB channels by `brightness` (0 = black,
+ * 1 = unchanged), keeping its alpha. Render-only helper: returns #RRGGBB, or
+ * #RRGGBBAA for a non-opaque color. An unparseable color is returned
+ * unchanged, as in `shiftColorTone`.
+ */
+export declare const scaleColorBrightness: (color: string, brightness: number) => string;
+/**
  * Rotates the color's hue by `hue` degrees and adds `lightness` (a fraction
  * of 1, clamped to [0, 1]) to its HSL lightness, keeping its alpha. Render-only
  * helper: returns #RRGGBB, or #RRGGBBAA for a non-opaque color.

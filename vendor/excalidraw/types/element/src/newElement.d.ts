@@ -1,5 +1,6 @@
 import type { MarkOptional } from "@excalidraw/common/utility-types";
 import type { RenderEnvironment } from "./renderEnvironment";
+import type { TextFormats } from "./textFormats";
 import type { ExcalidrawImageElement, ExcalidrawTextElement, ExcalidrawLinearElement, ExcalidrawGenericElement, NonDeleted, TextAlign, VerticalAlign, Arrowhead, ExcalidrawFreeDrawElement, FontFamilyValues, ExcalidrawTextContainer, ExcalidrawFrameElement, ExcalidrawEmbeddableElement, ExcalidrawMagicFrameElement, ExcalidrawIframeElement, ElementsMap, ExcalidrawArrowElement, ExcalidrawElbowArrowElement, ExcalidrawLineElement, OrderedExcalidrawElement, ExcalidrawStickyNoteElement } from "./types";
 export type ElementConstructorOpts = MarkOptional<Omit<ExcalidrawGenericElement, "id" | "type" | "isDeleted" | "updated">, "width" | "height" | "angle" | "groupIds" | "frameId" | "index" | "boundElements" | "seed" | "version" | "versionNonce" | "link" | "strokeStyle" | "fillStyle" | "strokeColor" | "backgroundColor" | "roughness" | "strokeWidth" | "roundness" | "locked" | "opacity" | "customData" | "created">;
 export declare const newElement: (opts: {
@@ -64,6 +65,11 @@ export declare const newTextElement: (opts: {
     autoResize?: ExcalidrawTextElement["autoResize"];
     labelPosition?: ExcalidrawTextElement["labelPosition"];
     baseFontSize?: ExcalidrawTextElement["baseFontSize"];
+    /**
+     * KuszCanvas: bold/italic/underline ranges over the source text
+     * (`rawText`, else `originalText`; see `getTextFormatSourceText`)
+     */
+    textFormats?: TextFormats;
     renderEnvironment?: RenderEnvironment;
 } & ElementConstructorOpts) => NonDeleted<ExcalidrawTextElement>;
 export declare const refreshTextDimensions: (textElement: ExcalidrawTextElement, container: ExcalidrawTextContainer | null, elementsMap: ElementsMap, text?: string, 
@@ -73,7 +79,12 @@ export declare const refreshTextDimensions: (textElement: ExcalidrawTextElement,
  * width from then on (`autoResize: false`), anchored as its growth was. A
  * text that is already wider keeps growing.
  */
-maxWidth?: number, renderEnvironment?: RenderEnvironment) => {
+maxWidth?: number, renderEnvironment?: RenderEnvironment, 
+/**
+ * KuszCanvas: bold/italic/underline ranges over `text`. Defaults to the
+ * element's own when `text` is its `originalText`, none otherwise.
+ */
+textFormats?: TextFormats | undefined) => {
     x: number;
     y: number;
     width: number;

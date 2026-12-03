@@ -352,6 +352,9 @@ export interface AppState {
     currentItemStickynoteBackgroundColor: string;
     currentItemBackgroundColor: string;
     currentItemFillStyle: ExcalidrawElement["fillStyle"];
+    /** KuszCanvas: the current solid fill was set on the blackboard, so new
+     * elements stay solid there (see `blackboardFill.ts`) */
+    currentItemBlackboardSolid: boolean;
     currentItemStrokeWidth: number | undefined;
     currentItemStrokeWidthKey: StrokeWidthKey;
     currentItemStrokeStyle: ExcalidrawElement["strokeStyle"];

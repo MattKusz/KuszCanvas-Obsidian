@@ -1,5 +1,5 @@
-export type MarkdownShortcutStyle = "bold" | "italic" | "underline";
-export type MarkdownShortcutKey = Readonly<{
+import type { TextFormatStyle } from "./textFormats";
+export type TextFormatShortcutKey = Readonly<{
     /** `KeyboardEvent.key` */
     key: string;
     /** `KeyboardEvent.code`, for layouts whose letters aren't Latin */
@@ -8,7 +8,7 @@ export type MarkdownShortcutKey = Readonly<{
     shiftKey: boolean;
     altKey: boolean;
 }>;
-export type MarkdownStyleEdit = Readonly<{
+export type MarkdownTextEdit = Readonly<{
     value: string;
     selectionStart: number;
     selectionEnd: number;
@@ -17,17 +17,8 @@ export type MarkdownStyleEdit = Readonly<{
     replaceEnd: number;
     replacement: string;
 }>;
-/** The style a key press toggles, or `null` for any other key. */
-export declare const getMarkdownShortcutStyle: (event: MarkdownShortcutKey) => MarkdownShortcutStyle | null;
-/**
- * Toggles `style` on the selection of `value`.
- *
- * A caret gets an empty marker pair (or loses one it sits in). A selection
- * is styled line by line, past list and quote prefixes and surrounding
- * whitespace; the style comes off when every selected line already has it.
- * The result selects the styled text without its markers.
- */
-export declare const toggleMarkdownStyle: (value: string, selectionStart: number, selectionEnd: number, style: MarkdownShortcutStyle) => MarkdownStyleEdit;
+/** The format a key press toggles, or `null` for any other key. */
+export declare const getTextFormatShortcutStyle: (event: TextFormatShortcutKey) => TextFormatStyle | null;
 /**
  * Enter at a caret inside a list item's content: the new line starts the
  * next item (same indent and quote markers, the next number, an open
@@ -37,4 +28,4 @@ export declare const toggleMarkdownStyle: (value: string, selectionStart: number
  * Returns `null` when Enter should insert a plain newline: a selection, a
  * line that isn't a list item, or a caret inside the item's marker.
  */
-export declare const continueMarkdownList: (value: string, selectionStart: number, selectionEnd: number) => MarkdownStyleEdit | null;
+export declare const continueMarkdownList: (value: string, selectionStart: number, selectionEnd: number) => MarkdownTextEdit | null;

@@ -1,15 +1,12 @@
 /**
- * KuszCanvas: main-menu switches for the engine's render flags. A switch
+ * KuszCanvas: main-menu switch for the engine's render flag. A switch
  * writes the same plugin setting as the settings page, so it applies to every
  * drawing and persists; the engine reads the setting live through the common
  * host adapter (`obsidianCommonHostAdapter.ts`).
  */
 
 /** Plugin settings the main menu can switch. */
-export const RENDER_FLAG_SETTINGS = [
-  "blackboardDarkMode",
-  "renderMarkdownInText",
-] as const;
+export const RENDER_FLAG_SETTINGS = ["blackboardDarkMode"] as const;
 
 export type RenderFlagSetting = (typeof RENDER_FLAG_SETTINGS)[number];
 

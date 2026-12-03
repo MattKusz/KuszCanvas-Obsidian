@@ -1506,659 +1506,654 @@
       "line": 106
     },
     {
-      "name": "renderMarkdownInText",
+      "name": "defaultMode",
       "path": "src/core/settingsDefaults.ts",
       "line": 107
     },
     {
-      "name": "defaultMode",
+      "name": "defaultPenMode",
       "path": "src/core/settingsDefaults.ts",
       "line": 108
     },
     {
-      "name": "defaultPenMode",
+      "name": "penModeDoubleTapEraser",
       "path": "src/core/settingsDefaults.ts",
       "line": 109
     },
     {
-      "name": "penModeDoubleTapEraser",
+      "name": "penModeSingleFingerPanning",
       "path": "src/core/settingsDefaults.ts",
       "line": 110
     },
     {
-      "name": "penModeSingleFingerPanning",
+      "name": "penModeCrosshairVisible",
       "path": "src/core/settingsDefaults.ts",
       "line": 111
     },
     {
-      "name": "penModeCrosshairVisible",
+      "name": "renderImageInMarkdownReadingMode",
       "path": "src/core/settingsDefaults.ts",
       "line": 112
     },
     {
-      "name": "renderImageInMarkdownReadingMode",
+      "name": "renderImageInHoverPreviewForMDNotes",
       "path": "src/core/settingsDefaults.ts",
       "line": 113
     },
     {
-      "name": "renderImageInHoverPreviewForMDNotes",
+      "name": "renderImageInMarkdownToPDF",
       "path": "src/core/settingsDefaults.ts",
       "line": 114
     },
     {
-      "name": "renderImageInMarkdownToPDF",
+      "name": "allowPinchZoom",
       "path": "src/core/settingsDefaults.ts",
       "line": 115
     },
     {
-      "name": "allowPinchZoom",
+      "name": "allowWheelZoom",
       "path": "src/core/settingsDefaults.ts",
       "line": 116
     },
     {
-      "name": "allowWheelZoom",
+      "name": "zoomToFitOnOpen",
       "path": "src/core/settingsDefaults.ts",
       "line": 117
     },
     {
-      "name": "zoomToFitOnOpen",
+      "name": "zoomToFitOnResize",
       "path": "src/core/settingsDefaults.ts",
       "line": 118
     },
     {
-      "name": "zoomToFitOnResize",
+      "name": "zoomToFitMaxLevel",
       "path": "src/core/settingsDefaults.ts",
       "line": 119
     },
     {
-      "name": "zoomToFitMaxLevel",
+      "name": "zoomStep",
       "path": "src/core/settingsDefaults.ts",
       "line": 120
     },
     {
-      "name": "zoomStep",
+      "name": "zoomMin",
       "path": "src/core/settingsDefaults.ts",
       "line": 121
     },
     {
-      "name": "zoomMin",
+      "name": "zoomMax",
       "path": "src/core/settingsDefaults.ts",
       "line": 122
     },
     {
-      "name": "zoomMax",
+      "name": "openInAdjacentPane",
       "path": "src/core/settingsDefaults.ts",
       "line": 123
     },
     {
-      "name": "openInAdjacentPane",
+      "name": "showSecondOrderLinks",
       "path": "src/core/settingsDefaults.ts",
       "line": 124
     },
     {
-      "name": "showSecondOrderLinks",
+      "name": "focusOnFileTab",
       "path": "src/core/settingsDefaults.ts",
       "line": 125
     },
     {
-      "name": "focusOnFileTab",
+      "name": "openInMainWorkspace",
       "path": "src/core/settingsDefaults.ts",
       "line": 126
     },
     {
-      "name": "openInMainWorkspace",
+      "name": "showLinkBrackets",
       "path": "src/core/settingsDefaults.ts",
       "line": 127
     },
     {
-      "name": "showLinkBrackets",
+      "name": "syncElementLinkWithText",
       "path": "src/core/settingsDefaults.ts",
       "line": 128
     },
     {
-      "name": "syncElementLinkWithText",
+      "name": "linkPrefix",
       "path": "src/core/settingsDefaults.ts",
       "line": 129
     },
     {
-      "name": "linkPrefix",
+      "name": "urlPrefix",
       "path": "src/core/settingsDefaults.ts",
       "line": 130
     },
     {
-      "name": "urlPrefix",
+      "name": "parseTODO",
       "path": "src/core/settingsDefaults.ts",
       "line": 131
     },
     {
-      "name": "parseTODO",
+      "name": "todo",
       "path": "src/core/settingsDefaults.ts",
       "line": 132
     },
     {
-      "name": "todo",
+      "name": "done",
       "path": "src/core/settingsDefaults.ts",
       "line": 133
     },
     {
-      "name": "done",
+      "name": "hoverPreviewWithoutCTRL",
       "path": "src/core/settingsDefaults.ts",
       "line": 134
     },
     {
-      "name": "hoverPreviewWithoutCTRL",
+      "name": "linkOpacity",
       "path": "src/core/settingsDefaults.ts",
       "line": 135
     },
     {
-      "name": "linkOpacity",
+      "name": "allowCtrlClick",
       "path": "src/core/settingsDefaults.ts",
       "line": 136
     },
     {
-      "name": "allowCtrlClick",
+      "name": "forceWrap",
       "path": "src/core/settingsDefaults.ts",
       "line": 137
     },
     {
-      "name": "forceWrap",
+      "name": "pageTransclusionCharLimit",
       "path": "src/core/settingsDefaults.ts",
       "line": 138
     },
     {
-      "name": "pageTransclusionCharLimit",
+      "name": "wordWrappingDefault",
       "path": "src/core/settingsDefaults.ts",
       "line": 139
     },
     {
-      "name": "wordWrappingDefault",
+      "name": "removeTransclusionQuoteSigns",
       "path": "src/core/settingsDefaults.ts",
       "line": 140
     },
     {
-      "name": "removeTransclusionQuoteSigns",
+      "name": "oEmbedAllowed",
       "path": "src/core/settingsDefaults.ts",
       "line": 141
     },
     {
-      "name": "oEmbedAllowed",
+      "name": "pngExportScale",
       "path": "src/core/settingsDefaults.ts",
       "line": 142
     },
     {
-      "name": "pngExportScale",
+      "name": "exportWithTheme",
       "path": "src/core/settingsDefaults.ts",
       "line": 143
     },
     {
-      "name": "exportWithTheme",
+      "name": "exportWithBackground",
       "path": "src/core/settingsDefaults.ts",
       "line": 144
     },
     {
-      "name": "exportWithBackground",
+      "name": "exportPaddingSVG",
       "path": "src/core/settingsDefaults.ts",
       "line": 145
     },
     {
-      "name": "exportPaddingSVG",
+      "name": "exportEmbedScene",
       "path": "src/core/settingsDefaults.ts",
       "line": 146
     },
     {
-      "name": "exportEmbedScene",
+      "name": "keepInSync",
       "path": "src/core/settingsDefaults.ts",
       "line": 147
     },
     {
-      "name": "keepInSync",
+      "name": "autoexportSVG",
       "path": "src/core/settingsDefaults.ts",
       "line": 148
     },
     {
-      "name": "autoexportSVG",
+      "name": "autoexportPNG",
       "path": "src/core/settingsDefaults.ts",
       "line": 149
     },
     {
-      "name": "autoexportPNG",
+      "name": "autoExportLightAndDark",
       "path": "src/core/settingsDefaults.ts",
       "line": 150
     },
     {
-      "name": "autoExportLightAndDark",
+      "name": "autoexportExcalidraw",
       "path": "src/core/settingsDefaults.ts",
       "line": 151
     },
     {
-      "name": "autoexportExcalidraw",
+      "name": "embedType",
       "path": "src/core/settingsDefaults.ts",
       "line": 152
     },
     {
-      "name": "embedType",
+      "name": "embedMarkdownCommentLinks",
       "path": "src/core/settingsDefaults.ts",
       "line": 153
     },
     {
-      "name": "embedMarkdownCommentLinks",
+      "name": "embedWikiLink",
       "path": "src/core/settingsDefaults.ts",
       "line": 154
     },
     {
-      "name": "embedWikiLink",
-      "path": "src/core/settingsDefaults.ts",
-      "line": 155
-    },
-    {
       "name": "embedPlaceholderImage",
       "path": "src/core/settingsDefaults.ts",
-      "line": 159
+      "line": 158
     },
     {
       "name": "syncExcalidraw",
       "path": "src/core/settingsDefaults.ts",
-      "line": 160
+      "line": 159
     },
     {
       "name": "compatibilityMode",
       "path": "src/core/settingsDefaults.ts",
-      "line": 161
+      "line": 160
     },
     {
       "name": "experimentalFileType",
       "path": "src/core/settingsDefaults.ts",
-      "line": 162
+      "line": 161
     },
     {
       "name": "experimentalFileTag",
       "path": "src/core/settingsDefaults.ts",
-      "line": 163
+      "line": 162
     },
     {
       "name": "experimentalLivePreview",
       "path": "src/core/settingsDefaults.ts",
-      "line": 164
+      "line": 163
     },
     {
       "name": "fadeOutExcalidrawMarkup",
       "path": "src/core/settingsDefaults.ts",
-      "line": 165
+      "line": 164
     },
     {
       "name": "loadPropertySuggestions",
       "path": "src/core/settingsDefaults.ts",
-      "line": 166
+      "line": 165
     },
     {
       "name": "experimentalEnableFourthFont",
       "path": "src/core/settingsDefaults.ts",
-      "line": 167
+      "line": 166
     },
     {
       "name": "experimantalFourthFont",
       "path": "src/core/settingsDefaults.ts",
-      "line": 168
+      "line": 167
     },
     {
       "name": "addDummyTextElement",
       "path": "src/core/settingsDefaults.ts",
-      "line": 169
+      "line": 168
     },
     {
       "name": "zoteroCompatibility",
       "path": "src/core/settingsDefaults.ts",
-      "line": 170
+      "line": 169
     },
     {
       "name": "fieldSuggester",
       "path": "src/core/settingsDefaults.ts",
-      "line": 171
+      "line": 170
     },
     {
       "name": "enableOnloadScripts",
       "path": "src/core/settingsDefaults.ts",
-      "line": 172
+      "line": 171
     },
     {
       "name": "enableCommandLinks",
       "path": "src/core/settingsDefaults.ts",
-      "line": 173
+      "line": 172
     },
     {
       "name": "drawingOpenCount",
       "path": "src/core/settingsDefaults.ts",
-      "line": 175
+      "line": 174
     },
     {
       "name": "library",
       "path": "src/core/settingsDefaults.ts",
-      "line": 176
+      "line": 175
     },
     {
       "name": "library2",
       "path": "src/core/settingsDefaults.ts",
-      "line": 177
+      "line": 176
     },
     {
       "name": "imageElementNotice",
       "path": "src/core/settingsDefaults.ts",
-      "line": 179
+      "line": 178
     },
     {
       "name": "mdSVGwidth",
       "path": "src/core/settingsDefaults.ts",
-      "line": 182
+      "line": 181
     },
     {
       "name": "mdSVGmaxHeight",
       "path": "src/core/settingsDefaults.ts",
-      "line": 183
+      "line": 182
     },
     {
       "name": "mdFont",
       "path": "src/core/settingsDefaults.ts",
-      "line": 184
+      "line": 183
     },
     {
       "name": "mdFontColor",
       "path": "src/core/settingsDefaults.ts",
-      "line": 185
+      "line": 184
     },
     {
       "name": "mdBorderColor",
       "path": "src/core/settingsDefaults.ts",
-      "line": 186
+      "line": 185
     },
     {
       "name": "mdCSS",
       "path": "src/core/settingsDefaults.ts",
-      "line": 187
+      "line": 186
     },
     {
       "name": "markdownImageSettings",
       "path": "src/core/settingsDefaults.ts",
-      "line": 188
+      "line": 187
     },
     {
       "name": "markdownImageDeletionPreference",
       "path": "src/core/settingsDefaults.ts",
-      "line": 189
+      "line": 188
     },
     {
       "name": "pasteCodeBlockAs",
       "path": "src/core/settingsDefaults.ts",
-      "line": 190
+      "line": 189
     },
     {
       "name": "scriptEngineSettings",
       "path": "src/core/settingsDefaults.ts",
-      "line": 191
+      "line": 190
     },
     {
       "name": "autostartScripts",
       "path": "src/core/settingsDefaults.ts",
-      "line": 199
+      "line": 198
     },
     {
       "name": "autostartScriptFailures",
       "path": "src/core/settingsDefaults.ts",
-      "line": 206
+      "line": 205
     },
     {
       "name": "previousRelease",
       "path": "src/core/settingsDefaults.ts",
-      "line": 209
+      "line": 208
     },
     {
       "name": "showReleaseNotes",
       "path": "src/core/settingsDefaults.ts",
-      "line": 210
+      "line": 209
     },
     {
       "name": "useDeclarativeSettings",
       "path": "src/core/settingsDefaults.ts",
-      "line": 211
+      "line": 210
     },
     {
       "name": "excalidrawMasteryPromoCollapsed",
       "path": "src/core/settingsDefaults.ts",
-      "line": 212
+      "line": 211
     },
     {
       "name": "compareManifestToPluginVersion",
       "path": "src/core/settingsDefaults.ts",
-      "line": 213
+      "line": 212
     },
     {
       "name": "showNewVersionNotification",
       "path": "src/core/settingsDefaults.ts",
-      "line": 214
+      "line": 213
     },
     {
       "name": "latexBoilerplate",
       "path": "src/core/settingsDefaults.ts",
-      "line": 216
+      "line": 215
     },
     {
       "name": "latexPreambleLocation",
       "path": "src/core/settingsDefaults.ts",
-      "line": 217
+      "line": 216
     },
     {
       "name": "taskboneEnabled",
       "path": "src/core/settingsDefaults.ts",
-      "line": 218
+      "line": 217
     },
     {
       "name": "taskboneAPIkey",
       "path": "src/core/settingsDefaults.ts",
-      "line": 219
+      "line": 218
     },
     {
       "name": "pinnedScripts",
       "path": "src/core/settingsDefaults.ts",
-      "line": 220
+      "line": 219
     },
     {
       "name": "sidepanelTabs",
       "path": "src/core/settingsDefaults.ts",
-      "line": 221
+      "line": 220
     },
     {
       "name": "customPens",
       "path": "src/core/settingsDefaults.ts",
-      "line": 222
+      "line": 221
     },
     {
       "name": "numberOfCustomPens",
       "path": "src/core/settingsDefaults.ts",
-      "line": 223
+      "line": 222
     },
     {
       "name": "pdfScale",
       "path": "src/core/settingsDefaults.ts",
-      "line": 224
+      "line": 223
     },
     {
       "name": "pdfBorderBox",
       "path": "src/core/settingsDefaults.ts",
-      "line": 225
+      "line": 224
     },
     {
       "name": "pdfFrame",
       "path": "src/core/settingsDefaults.ts",
-      "line": 226
+      "line": 225
     },
     {
       "name": "pdfGapSize",
       "path": "src/core/settingsDefaults.ts",
-      "line": 227
+      "line": 226
     },
     {
       "name": "pdfGroupPages",
       "path": "src/core/settingsDefaults.ts",
-      "line": 228
+      "line": 227
     },
     {
       "name": "pdfLockAfterImport",
       "path": "src/core/settingsDefaults.ts",
-      "line": 229
+      "line": 228
     },
     {
       "name": "pdfNumColumns",
       "path": "src/core/settingsDefaults.ts",
-      "line": 230
+      "line": 229
     },
     {
       "name": "pdfNumRows",
       "path": "src/core/settingsDefaults.ts",
-      "line": 231
+      "line": 230
     },
     {
       "name": "pdfDirection",
       "path": "src/core/settingsDefaults.ts",
-      "line": 232
+      "line": 231
     },
     {
       "name": "pdfImportScale",
       "path": "src/core/settingsDefaults.ts",
-      "line": 233
+      "line": 232
     },
     {
       "name": "gridSettings",
       "path": "src/core/settingsDefaults.ts",
-      "line": 234
+      "line": 233
     },
     {
       "name": "laserSettings",
       "path": "src/core/settingsDefaults.ts",
-      "line": 235
+      "line": 234
     },
     {
       "name": "embeddableMarkdownDefaults",
       "path": "src/core/settingsDefaults.ts",
-      "line": 240
+      "line": 239
     },
     {
       "name": "markdownNodeOneClickEditing",
       "path": "src/core/settingsDefaults.ts",
-      "line": 241
+      "line": 240
     },
     {
       "name": "canvasImmersiveEmbed",
       "path": "src/core/settingsDefaults.ts",
-      "line": 242
+      "line": 241
     },
     {
       "name": "startupScriptPath",
       "path": "src/core/settingsDefaults.ts",
-      "line": 243
+      "line": 242
     },
     {
       "name": "aiEnabled",
       "path": "src/core/settingsDefaults.ts",
-      "line": 244
+      "line": 243
     },
     {
       "name": "aiVerboseLogging",
       "path": "src/core/settingsDefaults.ts",
-      "line": 245
+      "line": 244
     },
     {
       "name": "aiProviderProfiles",
       "path": "src/core/settingsDefaults.ts",
-      "line": 246
+      "line": 245
     },
     {
       "name": "aiTextModelConfigs",
       "path": "src/core/settingsDefaults.ts",
-      "line": 247
+      "line": 246
     },
     {
       "name": "aiImageModelConfigs",
       "path": "src/core/settingsDefaults.ts",
-      "line": 248
+      "line": 247
     },
     {
       "name": "aiDefaultTextModel",
       "path": "src/core/settingsDefaults.ts",
-      "line": 249
+      "line": 248
     },
     {
       "name": "aiDefaultMultimodalModel",
       "path": "src/core/settingsDefaults.ts",
-      "line": 250
+      "line": 249
     },
     {
       "name": "aiDefaultImageGenerationModel",
       "path": "src/core/settingsDefaults.ts",
-      "line": 251
+      "line": 250
     },
     {
       "name": "aiDefaultMaxOutgoingTokens",
       "path": "src/core/settingsDefaults.ts",
-      "line": 252
+      "line": 251
     },
     {
       "name": "aiDefaultMaxResponseTokens",
       "path": "src/core/settingsDefaults.ts",
-      "line": 253
+      "line": 252
     },
     {
       "name": "modifierKeyConfig",
       "path": "src/core/settingsDefaults.ts",
-      "line": 254
+      "line": 253
     },
     {
       "name": "slidingPanesSupport",
       "path": "src/core/settingsDefaults.ts",
-      "line": 258
+      "line": 257
     },
     {
       "name": "areaZoomLimit",
       "path": "src/core/settingsDefaults.ts",
-      "line": 259
+      "line": 258
     },
     {
       "name": "longPressDesktop",
       "path": "src/core/settingsDefaults.ts",
-      "line": 260
+      "line": 259
     },
     {
       "name": "longPressMobile",
       "path": "src/core/settingsDefaults.ts",
-      "line": 261
+      "line": 260
     },
     {
       "name": "doubleClickLinkOpenViewMode",
       "path": "src/core/settingsDefaults.ts",
-      "line": 262
+      "line": 261
     },
     {
       "name": "rank",
       "path": "src/core/settingsDefaults.ts",
-      "line": 263
+      "line": 262
     },
     {
       "name": "modifierKeyOverrides",
       "path": "src/core/settingsDefaults.ts",
-      "line": 264
+      "line": 263
     },
     {
       "name": "showSplashscreen",
       "path": "src/core/settingsDefaults.ts",
-      "line": 265
+      "line": 264
     },
     {
       "name": "pdfSettings",
       "path": "src/core/settingsDefaults.ts",
-      "line": 266
+      "line": 265
     },
     {
       "name": "disableContextMenu",
       "path": "src/core/settingsDefaults.ts",
-      "line": 267
+      "line": 266
     }
   ],
   "frontmatter": [

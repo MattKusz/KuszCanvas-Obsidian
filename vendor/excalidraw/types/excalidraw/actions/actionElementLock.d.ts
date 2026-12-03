@@ -91,6 +91,7 @@ export declare const actionToggleElementLock: {
             currentItemStickynoteBackgroundColor: string;
             currentItemBackgroundColor: string;
             currentItemFillStyle: ExcalidrawElement["fillStyle"];
+            currentItemBlackboardSolid: boolean;
             currentItemStrokeWidth: number | undefined;
             currentItemStrokeWidthKey: import("@excalidraw/common").StrokeWidthKey;
             currentItemStrokeStyle: ExcalidrawElement["strokeStyle"];
@@ -323,6 +324,7 @@ export declare const actionUnlockAllElements: {
             currentItemStickynoteBackgroundColor: string;
             currentItemBackgroundColor: string;
             currentItemFillStyle: ExcalidrawElement["fillStyle"];
+            currentItemBlackboardSolid: boolean;
             currentItemStrokeWidth: number | undefined;
             currentItemStrokeWidthKey: import("@excalidraw/common").StrokeWidthKey;
             currentItemStrokeStyle: ExcalidrawElement["strokeStyle"];

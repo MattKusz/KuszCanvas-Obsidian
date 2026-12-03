@@ -1,6 +1,7 @@
 import type { LocalPoint, Radians } from "@excalidraw/math";
 import type { FONT_FAMILY, ROUNDNESS, TEXT_ALIGN, THEME, VERTICAL_ALIGN } from "@excalidraw/common";
 import type { MakeBrand, MarkNonNullable, Merge, ValueOf } from "@excalidraw/common/utility-types";
+import type { TextFormats } from "./textFormats";
 export type ChartType = "bar" | "line" | "radar";
 export type FillStyle = "hachure" | "cross-hatch" | "solid" | "zigzag";
 export type FontFamilyKeys = keyof typeof FONT_FAMILY;
@@ -223,6 +224,14 @@ export type ExcalidrawTextElement = _ExcalidrawElementBase & Readonly<{
     verticalAlign: VerticalAlign;
     containerId: ExcalidrawTextContainer["id"] | null;
     originalText: string;
+    /**
+     * KuszCanvas: bold, italic and underline as ranges over the source text,
+     * `rawText` (else `originalText`): see `textFormats.ts`. Absent when
+     * nothing is formatted. Whoever changes the source text must carry the
+     * ranges along; read them over `originalText` with
+     * `getDisplayTextFormats`.
+     */
+    textFormats?: TextFormats;
     /**
      * If `true` the width will fit the text. If `false`, the text will
      * wrap to fit the width.

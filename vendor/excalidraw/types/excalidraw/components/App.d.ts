@@ -1,5 +1,6 @@
 import React from "react";
-import { AppEventBus, type EXPORT_IMAGE_TYPES, Emitter, type EditorInterface, type StylesPanelMode } from "@excalidraw/common";
+import { // KuszCanvas -- blackboard fills
+AppEventBus, type EXPORT_IMAGE_TYPES, Emitter, type EditorInterface, type StylesPanelMode } from "@excalidraw/common";
 import { LinearElementEditor, Scene, Store, type ElementUpdate, StoreDelta, type ApplyToOptions } from "@excalidraw/element";
 import type { ExcalidrawElement, ExcalidrawLinearElement, NonDeleted, FileId, NonDeletedExcalidrawElement, ExcalidrawTextElement, // zsviczian -- double-click edit guard retains the existing text type
 ExcalidrawFrameLikeElement, ExcalidrawIframeElement, ExcalidrawEmbeddableElement, Ordered, SceneElementsMap } from "@excalidraw/element/types";

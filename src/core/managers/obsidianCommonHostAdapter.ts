@@ -40,8 +40,7 @@ export const createObsidianCommonHostAdapter = (
     plugin.getHighlightColor(sceneBackgroundColor, opacity),
   // KuszCanvas (common host protocol 2): read on every render so a settings
   // toggle takes effect on the next repaint. Strict `true` check because the
-  // renderer must never throw on a malformed settings file.
+  // renderer must never throw on a malformed settings file. Protocol 5
+  // dropped the Markdown-text flag: Markdown always renders.
   isBlackboardModeEnabled: () => plugin.settings.blackboardDarkMode === true,
-  isMarkdownTextRenderingEnabled: () =>
-    plugin.settings.renderMarkdownInText === true,
 });

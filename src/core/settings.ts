@@ -2983,18 +2983,6 @@ export class ExcalidrawSettingTab extends PluginSettingTab {
         },
       },
       {
-        name: t("RENDER_MARKDOWN_IN_TEXT_NAME"),
-        desc: fragWithHTML(t("RENDER_MARKDOWN_IN_TEXT_DESC")),
-        aliases: ["markdown", "bold", "italic", "rich text", "formatting"],
-        control: {
-          type: "toggle",
-          key: "renderMarkdownInText",
-          before: () => {
-            this.requestRedrawRenderFlags = true;
-          },
-        },
-      },
-      {
         name: t("DEFAULT_OPEN_MODE_NAME"),
         desc: fragWithHTML(t("DEFAULT_OPEN_MODE_DESC")),
         aliases: ["default open mode", "normal", "zen", "view mode"],

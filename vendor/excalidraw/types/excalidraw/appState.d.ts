@@ -48,6 +48,7 @@ export declare const clearAppStateForLocalStorage: (appState: Partial<AppState>)
     currentItemStickynoteBackgroundColor?: string | undefined;
     currentItemBackgroundColor?: string | undefined;
     currentItemFillStyle?: import("@excalidraw/element/types").FillStyle | undefined;
+    currentItemBlackboardSolid?: boolean | undefined;
     currentItemStrokeWidth?: number | undefined;
     currentItemStrokeWidthKey?: import("@excalidraw/common").StrokeWidthKey | undefined;
     currentItemStrokeStyle?: import("@excalidraw/element/types").StrokeStyle | undefined;

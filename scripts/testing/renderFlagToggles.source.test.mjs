@@ -1,7 +1,7 @@
 /**
- * KuszCanvas: the main-menu switches for blackboard mode and Markdown text
- * write the plugin setting, redraw every open drawing and save, the same as
- * the settings page.
+ * KuszCanvas: the main-menu switch for blackboard mode writes the plugin
+ * setting, redraws every open drawing and saves, the same as the settings
+ * page. Markdown text always renders, so it has no switch.
  */
 import assert from "node:assert/strict";
 import test from "node:test";
@@ -14,7 +14,7 @@ const fakePlugin = () => {
   const calls = [];
   return {
     calls,
-    settings: { blackboardDarkMode: true, renderMarkdownInText: true },
+    settings: { blackboardDarkMode: true },
     saveSettings: async () => {
       calls.push("save");
     },
@@ -23,17 +23,14 @@ const fakePlugin = () => {
 const fakeView = (plugin, name) => ({
   redrawAfterRenderFlagChange: () => {
     plugin.calls.push(
-      `redraw ${name} bb=${plugin.settings.blackboardDarkMode} md=${plugin.settings.renderMarkdownInText}`,
+      `redraw ${name} bb=${plugin.settings.blackboardDarkMode}`,
     );
     return true;
   },
 });
 
-test("lists the two switchable render settings", () => {
-  assert.deepEqual([...RENDER_FLAG_SETTINGS], [
-    "blackboardDarkMode",
-    "renderMarkdownInText",
-  ]);
+test("lists the one switchable render setting", () => {
+  assert.deepEqual([...RENDER_FLAG_SETTINGS], ["blackboardDarkMode"]);
 });
 
 test("sets the flag, redraws every open drawing, then saves", async () => {
@@ -41,26 +38,18 @@ test("sets the flag, redraws every open drawing, then saves", async () => {
   const views = [fakeView(plugin, "a"), fakeView(plugin, "b")];
   await setRenderFlagSetting(plugin, "blackboardDarkMode", false, () => views);
   assert.equal(plugin.settings.blackboardDarkMode, false);
-  assert.equal(plugin.settings.renderMarkdownInText, true);
-  assert.deepEqual(plugin.calls, [
-    "redraw a bb=false md=true",
-    "redraw b bb=false md=true",
-    "save",
-  ]);
-
-  plugin.calls.length = 0;
-  await setRenderFlagSetting(plugin, "renderMarkdownInText", false, () => views);
-  assert.deepEqual(plugin.calls, [
-    "redraw a bb=false md=false",
-    "redraw b bb=false md=false",
-    "save",
-  ]);
+  assert.deepEqual(plugin.calls, ["redraw a bb=false", "redraw b bb=false", "save"]);
 });
 
 test("rejects an unknown setting, a non-boolean value or a missing plugin", async () => {
   const plugin = fakePlugin();
   await assert.rejects(
     setRenderFlagSetting(plugin, "dynamicStyling", true, () => []),
+    /not a render flag/,
+  );
+  // retired with common host protocol 5
+  await assert.rejects(
+    setRenderFlagSetting(plugin, "renderMarkdownInText", true, () => []),
     /not a render flag/,
   );
   await assert.rejects(

@@ -176,6 +176,7 @@ export declare const actionClearCanvas: {
             currentItemStickynoteBackgroundColor: string;
             currentItemBackgroundColor: string;
             currentItemFillStyle: ExcalidrawElement["fillStyle"];
+            currentItemBlackboardSolid: boolean;
             currentItemStrokeWidth: number | undefined;
             currentItemStrokeWidthKey: import("@excalidraw/common").StrokeWidthKey;
             currentItemStrokeStyle: ExcalidrawElement["strokeStyle"];
@@ -318,6 +319,7 @@ export declare const actionZoomIn: {
             currentItemStickynoteBackgroundColor: string;
             currentItemBackgroundColor: string;
             currentItemFillStyle: ExcalidrawElement["fillStyle"];
+            currentItemBlackboardSolid: boolean;
             currentItemStrokeWidth: number | undefined;
             currentItemStrokeWidthKey: import("@excalidraw/common").StrokeWidthKey;
             currentItemStrokeStyle: ExcalidrawElement["strokeStyle"];
@@ -555,6 +557,7 @@ export declare const actionZoomOut: {
             currentItemStickynoteBackgroundColor: string;
             currentItemBackgroundColor: string;
             currentItemFillStyle: ExcalidrawElement["fillStyle"];
+            currentItemBlackboardSolid: boolean;
             currentItemStrokeWidth: number | undefined;
             currentItemStrokeWidthKey: import("@excalidraw/common").StrokeWidthKey;
             currentItemStrokeStyle: ExcalidrawElement["strokeStyle"];
@@ -792,6 +795,7 @@ export declare const actionResetZoom: {
             currentItemStickynoteBackgroundColor: string;
             currentItemBackgroundColor: string;
             currentItemFillStyle: ExcalidrawElement["fillStyle"];
+            currentItemBlackboardSolid: boolean;
             currentItemStrokeWidth: number | undefined;
             currentItemStrokeWidthKey: import("@excalidraw/common").StrokeWidthKey;
             currentItemStrokeStyle: ExcalidrawElement["strokeStyle"];
@@ -1029,6 +1033,7 @@ export declare const actionZoomToFitSelectionInViewport: {
             currentItemStickynoteBackgroundColor: string;
             currentItemBackgroundColor: string;
             currentItemFillStyle: ExcalidrawElement["fillStyle"];
+            currentItemBlackboardSolid: boolean;
             currentItemStrokeWidth: number | undefined;
             currentItemStrokeWidthKey: import("@excalidraw/common").StrokeWidthKey;
             currentItemStrokeStyle: ExcalidrawElement["strokeStyle"];
@@ -1265,6 +1270,7 @@ export declare const actionZoomToFitSelection: {
             currentItemStickynoteBackgroundColor: string;
             currentItemBackgroundColor: string;
             currentItemFillStyle: ExcalidrawElement["fillStyle"];
+            currentItemBlackboardSolid: boolean;
             currentItemStrokeWidth: number | undefined;
             currentItemStrokeWidthKey: import("@excalidraw/common").StrokeWidthKey;
             currentItemStrokeStyle: ExcalidrawElement["strokeStyle"];
@@ -1501,6 +1507,7 @@ export declare const actionZoomToFit: {
             currentItemStickynoteBackgroundColor: string;
             currentItemBackgroundColor: string;
             currentItemFillStyle: ExcalidrawElement["fillStyle"];
+            currentItemBlackboardSolid: boolean;
             currentItemStrokeWidth: number | undefined;
             currentItemStrokeWidthKey: import("@excalidraw/common").StrokeWidthKey;
             currentItemStrokeStyle: ExcalidrawElement["strokeStyle"];
@@ -1735,6 +1742,7 @@ margin?: number) => {
         currentItemStickynoteBackgroundColor: string;
         currentItemBackgroundColor: string;
         currentItemFillStyle: ExcalidrawElement["fillStyle"];
+        currentItemBlackboardSolid: boolean;
         currentItemStrokeWidth: number | undefined;
         currentItemStrokeWidthKey: import("@excalidraw/common").StrokeWidthKey;
         currentItemStrokeStyle: ExcalidrawElement["strokeStyle"];

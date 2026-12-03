@@ -27,11 +27,11 @@ companion plugins may too. The `ExcalidrawAutomate` global still works. The comm
 | Setting | Default | Where |
 | --- | --- | --- |
 | **Blackboard dark mode** (`blackboardDarkMode`) | On | Settings, and a switch in the canvas main menu |
-| **Render Markdown in text** (`renderMarkdownInText`) | On | Settings, and a switch in the canvas main menu |
 
-Both apply to every open drawing, including drawings in popout windows, as soon
-as you switch them. The main-menu switch and the settings page write the same
-setting.
+It applies to every open drawing, including drawings in popout windows, as soon
+as you switch it. The main-menu switch and the settings page write the same
+setting. Markdown in text always renders and has no setting; a
+`renderMarkdownInText` key left in `data.json` by an earlier build is ignored.
 
 ## Sticky notes
 
@@ -77,18 +77,28 @@ Shift to 0°, 45° or 90°. Pen pressure and drawing speed still set the line
 thickness. Release Shift to continue freehand from the pointer. Works with mouse
 and pen and with every custom pen.
 
+## Bold, italic and underline
+
+While editing free text, a shape label or a sticky note, Ctrl/Cmd+B, I and U
+toggle bold, italic and underline on the selection. With no selection, the
+shortcut sets the style of the next text you type.
+
+- The styles are stored as character ranges in the drawing's JSON, not as
+  Markdown, so the text itself stays clean: `**`, `*`, `_` and `<u>` show as
+  typed.
+- Typed text takes the style of the character before it; undo and redo restore
+  the styles with the text.
+- The styles show while editing, on the canvas, in SVG and PNG exports and in
+  drawing embeds in notes.
+
 ## Markdown in text
 
-With **Render Markdown in text** on, free text, shape labels and sticky-note
-labels show:
+Free text, shape labels and sticky-note labels always render this Markdown:
 
 | Write | Shows |
 | --- | --- |
-| `**bold**` or `__bold__` | bold |
-| `*italic*` or `_italic_` | italic (underscores only at word boundaries, so `snake_case` stays as typed) |
 | `~~strike~~` | strikethrough |
 | `==highlight==` | highlight |
-| `<u>underline</u>` | underline |
 | `` `code` `` | inline code |
 | `- item`, `* item`, `+ item` | bullet list |
 | `1. item` or `1) item` | numbered list |
@@ -98,10 +108,9 @@ labels show:
 - Headings, horizontal rules, fenced code and `#tags` show as typed.
 - A marker without its closing pair shows as typed; `\` escapes a marker.
 - Formatting can run across wrapped lines until a blank line.
-- While editing, Ctrl/Cmd+B, I and U toggle bold, italic and underline. Lines
-  holding the cursor or selection show their raw Markdown; the others show the
-  formatted result.
-- The stored text keeps its Markdown. Turning the setting off shows the raw text.
+- While editing, lines holding the cursor or selection show their raw
+  Markdown; the others show the formatted result.
+- The stored text keeps its Markdown.
 - SVG and PNG exports and drawing embeds in notes show the formatting.
 
 ## Blackboard dark mode

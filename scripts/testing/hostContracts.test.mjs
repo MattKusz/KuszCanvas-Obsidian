@@ -47,15 +47,15 @@ test(`plugin host and public Mermaid declarations match the ${typesSource} fork`
     const bridgeConfigure: typeof ExcalidrawLib.configureObsidianExcalidrawHost = canonicalConfigure;
 
     // KuszCanvas: common host protocol 2 adds blackboard + Markdown-text flags;
-    // protocol 4 drops protocol 3's accent colour
+    // protocol 4 drops protocol 3's accent colour; protocol 5 drops the
+    // Markdown-text flag
     declare const canonicalCommon: CommonHost.ObsidianCommonHostAdapter;
-    const coordinatedCommonProtocol: typeof CommonHost.OBSIDIAN_COMMON_HOST_PROTOCOL_VERSION = 4;
+    const coordinatedCommonProtocol: typeof CommonHost.OBSIDIAN_COMMON_HOST_PROTOCOL_VERSION = 5;
     const commonAdapter: CommonHost.ObsidianCommonHostAdapter =
       createObsidianCommonHostAdapter(plugin, ExcalidrawLib.OBSIDIAN_COMMON_HOST_PROTOCOL_VERSION);
     const commonBridge: ExcalidrawLib.ObsidianCommonHostAdapter = canonicalCommon;
     const commonConfigure: typeof CommonHost.configureObsidianCommonHost = ExcalidrawLib.configureObsidianCommonHost;
     const blackboard: boolean = commonAdapter.isBlackboardModeEnabled();
-    const markdownText: boolean = commonAdapter.isMarkdownTextRenderingEnabled();
   `;
   const host = ts.createCompilerHost(options);
   const originalGetSourceFile = host.getSourceFile.bind(host);

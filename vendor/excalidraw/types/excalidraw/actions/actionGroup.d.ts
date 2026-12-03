@@ -85,6 +85,7 @@ export declare const actionGroup: {
             currentItemStickynoteBackgroundColor: string;
             currentItemBackgroundColor: string;
             currentItemFillStyle: ExcalidrawElement["fillStyle"];
+            currentItemBlackboardSolid: boolean;
             currentItemStrokeWidth: number | undefined;
             currentItemStrokeWidthKey: import("@excalidraw/common").StrokeWidthKey;
             currentItemStrokeStyle: ExcalidrawElement["strokeStyle"];
@@ -321,6 +322,7 @@ export declare const actionUngroup: {
             currentItemStickynoteBackgroundColor: string;
             currentItemBackgroundColor: string;
             currentItemFillStyle: ExcalidrawElement["fillStyle"];
+            currentItemBlackboardSolid: boolean;
             currentItemStrokeWidth: number | undefined;
             currentItemStrokeWidthKey: import("@excalidraw/common").StrokeWidthKey;
             currentItemStrokeStyle: ExcalidrawElement["strokeStyle"];

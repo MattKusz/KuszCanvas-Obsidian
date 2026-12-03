@@ -1,4 +1,4 @@
-import { // KuszCanvas
+import { // KuszCanvas -- blackboard fills
 type StrokeWidthKey } from "@excalidraw/common";
 import { LinearElementEditor } from "@excalidraw/element";
 import type { Arrowhead, ExcalidrawBindableElement, ExcalidrawElement, ExcalidrawFreeDrawElement, ExcalidrawLinearElement, ExcalidrawTextElement, ExcalidrawFrameElement, FontFamilyValues, StrokeVariability, NonDeleted, NonDeletedExcalidrawElement, TextAlign } from "@excalidraw/element/types";
@@ -123,6 +123,7 @@ export declare const actionDecreaseFontSize: {
             currentItemStickynoteBackgroundColor: string;
             currentItemBackgroundColor: string;
             currentItemFillStyle: ExcalidrawElement["fillStyle"];
+            currentItemBlackboardSolid: boolean;
             currentItemStrokeWidth: number | undefined;
             currentItemStrokeWidthKey: StrokeWidthKey;
             currentItemStrokeStyle: ExcalidrawElement["strokeStyle"];
@@ -355,6 +356,7 @@ export declare const actionIncreaseFontSize: {
             currentItemStickynoteBackgroundColor: string;
             currentItemBackgroundColor: string;
             currentItemFillStyle: ExcalidrawElement["fillStyle"];
+            currentItemBlackboardSolid: boolean;
             currentItemStrokeWidth: number | undefined;
             currentItemStrokeWidthKey: StrokeWidthKey;
             currentItemStrokeStyle: ExcalidrawElement["strokeStyle"];
@@ -626,6 +628,7 @@ export declare const actionToggleFrameRole: {
             currentItemStickynoteBackgroundColor: string;
             currentItemBackgroundColor: string;
             currentItemFillStyle: ExcalidrawElement["fillStyle"];
+            currentItemBlackboardSolid: boolean;
             currentItemStrokeWidth: number | undefined;
             currentItemStrokeWidthKey: StrokeWidthKey;
             currentItemStrokeStyle: ExcalidrawElement["strokeStyle"];

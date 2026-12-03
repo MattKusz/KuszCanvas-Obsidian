@@ -1,4 +1,5 @@
 import type { MarkdownInlineStyle } from "./markdownText";
+import type { TextFormats } from "./textFormats";
 import type { WrappedTextLine } from "./textWrapping";
 import type { FontString } from "./types";
 /** Measures the advance width of `text` drawn in `font`. */
@@ -84,13 +85,18 @@ export declare const alignWrappedLines: (sourceText: string, visualText: string)
 /**
  * Lays out a text element's (possibly wrapped) `visualText` as Markdown.
  * Pass the unwrapped `sourceText` so wrapped tails are told apart from new
- * blocks. Returns `null` when the text renders exactly like raw text
- * (including right-to-left text, which keeps the plain renderer).
+ * blocks, and the element's `formats` (which index `sourceText`, or
+ * `visualText` without one) for bold, italic and underline. Formats past
+ * the text are clipped, not rejected: they come from saved files.
+ *
+ * Returns `null` when the text renders exactly like raw text (including
+ * right-to-left text, which keeps the plain renderer).
  */
-export declare const layoutMarkdownText: (visualText: string, font: FontString, measure: MarkdownMeasure, sourceText?: string) => MarkdownTextLayout | null;
+export declare const layoutMarkdownText: (visualText: string, font: FontString, measure: MarkdownMeasure, sourceText?: string, formats?: TextFormats) => MarkdownTextLayout | null;
 /**
- * Wraps `text` so each visual line's rendered Markdown fits `maxWidth`.
- * Mirrors `getWrappedTextLines` (offsets into `text`, trailing whitespace
- * trimmed at soft breaks); table rows and blank lines never wrap.
+ * Wraps `text` so each visual line's rendered Markdown (with `formats`, which
+ * index `text`) fits `maxWidth`. Mirrors `getWrappedTextLines` (offsets into
+ * `text`, trailing whitespace trimmed at soft breaks); table rows and blank
+ * lines never wrap.
  */
-export declare const wrapMarkdownText: (text: string, font: FontString, maxWidth: number, measure: MarkdownMeasure) => WrappedTextLine[];
+export declare const wrapMarkdownText: (text: string, font: FontString, maxWidth: number, measure: MarkdownMeasure, formats?: TextFormats) => WrappedTextLine[];

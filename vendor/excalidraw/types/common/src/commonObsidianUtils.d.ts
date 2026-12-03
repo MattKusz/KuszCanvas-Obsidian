@@ -20,9 +20,4 @@ export declare function getWidthHeightLimit(): number;
  * or when the host returns anything other than `true`, it is off.
  */
 export declare const isBlackboardModeEnabled: () => boolean;
-/**
- * KuszCanvas: inline Markdown rendering in text elements. Outside Obsidian,
- * or when the host returns anything other than `true`, it is off.
- */
-export declare const isMarkdownTextRenderingEnabled: () => boolean;
 export declare function getHighlightColor(sceneBgColor: string, opacity?: number): string;

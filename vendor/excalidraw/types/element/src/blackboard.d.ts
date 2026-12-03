@@ -44,12 +44,35 @@ export declare const isBlackboardRender: (theme: string, enabled: boolean) => bo
  */
 export declare const isChalkElement: (element: ExcalidrawElement, container: ExcalidrawElement | null) => boolean;
 /**
- * Whether `element` keeps its light-theme colours in blackboard mode: a
- * sticky note is paper on the board, and so is the label written on it.
+ * Whether `element` is painted as paper: in dark theme (blackboard or not) a
+ * sticky note keeps its light-theme colours, dimmed by `PAPER_BRIGHTNESS`
+ * (see `applyPaperFilter`), and so does the label written on it.
  *
  * @param container the bound-text container of `element`, if any
  */
-export declare const isPaperRender: (element: ExcalidrawElement, container: ExcalidrawElement | null, theme: string, blackboardEnabled: boolean) => boolean;
+export declare const isPaperRender: (element: ExcalidrawElement, container: ExcalidrawElement | null, theme: string) => boolean;
+/**
+ * Brightness of paper (sticky notes and their labels) in dark theme: the
+ * light-theme colours, dimmed slightly so a note doesn't glare on a dark
+ * canvas. 1 would be the light-theme colours unchanged.
+ */
+export declare const PAPER_BRIGHTNESS = 0.9;
+/** `color` as painted on paper in dark theme (see `isPaperRender`). */
+export declare const applyPaperFilter: (color: string) => string;
+/**
+ * `element`'s stroke colour as painted in `theme`: dimmed on paper (see
+ * `isPaperRender`), dark-filtered elsewhere in dark theme, else unchanged.
+ * For painters outside the canvas renderer, such as the text editor.
+ *
+ * @param container the bound-text container of `element`, if any
+ */
+export declare const getRenderedStrokeColor: (element: ExcalidrawElement, container: ExcalidrawElement | null, theme: string) => string;
+/**
+ * A copy of `element` with its stroke and background as painted on paper in
+ * dark theme. Draw it with the light theme. Render-only: never put the copy
+ * in the scene.
+ */
+export declare const toPaperElement: <T extends ExcalidrawElement>(element: T) => T;
 /**
  * Whether the text editor paints its live preview canvas (and hides the
  * textarea's glyphs): always for a Markdown layout; for plain chalk text

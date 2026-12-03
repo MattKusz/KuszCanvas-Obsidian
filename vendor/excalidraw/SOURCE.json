@@ -3,20 +3,20 @@
   "version": "0.18.147",
   "repository": "https://github.com/MattKusz/KuszCanvas.git",
   "branch": "master",
-  "commit": "07650436d8597c8f1cd2769cf5cafaa5535d4863",
+  "commit": "ca01497860c07f7d1d71cb01e7774951ecfb2104",
   "built": true,
-  "builtAt": "2026-11-27T00:29:22.838Z",
+  "builtAt": "2026-12-03T11:36:10.820Z",
   "artifacts": [
     {
       "name": "excalidraw.production.min.js",
-      "bytes": 6604626,
-      "sha256": "0776d5cd4c80beaebf50090bff89081b0d1f5daf6044fe73ce59c1a178187ce6",
+      "bytes": 6613542,
+      "sha256": "b05ad65d47210f04b3b7a00a1f022934ead84e1ae841d8f17ee7a78896907c74",
       "tracked": true
     },
     {
       "name": "excalidraw.development.js",
-      "bytes": 30868636,
-      "sha256": "61847b47beaa7380716dec7bbd42734550405796b58875ac34ac4fefa85d02e4",
+      "bytes": 30961651,
+      "sha256": "ed9061e2d7a216eaaf684971bf230e82eb996021deb96b0691a49ae72af026c3",
       "tracked": false
     },
     {

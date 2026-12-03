@@ -382,16 +382,11 @@ export class ViewExcalidrawExtensionRenderer {
       React.createElement(MainMenu.DefaultItems.ChangeCanvasBackground),
       React.createElement(MainMenu.DefaultItems.Preferences),
       React.createElement(MainMenu.DefaultItems.ToggleTheme),
-      // KuszCanvas: render-flag switches; they write the plugin settings
+      // KuszCanvas: render-flag switch; it writes the plugin setting
       React.createElement(this.RenderFlagToggle, {
         setting: "blackboardDarkMode",
         icon: ICONS.blackboardMode,
         label: t("BLACKBOARD_DARK_MODE_NAME"),
-      }),
-      React.createElement(this.RenderFlagToggle, {
-        setting: "renderMarkdownInText",
-        icon: ICONS.markdownText,
-        label: t("RENDER_MARKDOWN_IN_TEXT_NAME"),
       }),
       React.createElement(MainMenu.Separator),
       React.createElement(MainMenu.Item, {

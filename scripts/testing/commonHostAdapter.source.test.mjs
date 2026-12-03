@@ -1,7 +1,8 @@
 /**
- * KuszCanvas: the common host adapter exposes the blackboard and Markdown-text
- * render flags (common host protocol 2) as live reads of plugin settings.
- * Protocol 4 drops protocol 3's accent colour (Markdown tag pills).
+ * KuszCanvas: the common host adapter exposes the blackboard render flag as
+ * a live read of plugin settings. Protocol 4 dropped protocol 3's accent
+ * colour; protocol 5 drops the Markdown-text flag (Markdown always renders,
+ * and bold/italic/underline are stored as ranges, not Markdown).
  */
 import assert from "node:assert/strict";
 import test from "node:test";
@@ -18,42 +19,42 @@ const fakePlugin = (settings) => ({
 
 test("adapter passes the engine protocol through unchanged", () => {
   const adapter = createObsidianCommonHostAdapter(
-    fakePlugin({ blackboardDarkMode: true, renderMarkdownInText: true }),
-    4,
+    fakePlugin({ blackboardDarkMode: true }),
+    5,
   );
-  assert.equal(adapter.protocolVersion, 4);
+  assert.equal(adapter.protocolVersion, 5);
 });
 
-test("render flags are read live from the current settings object", () => {
-  const plugin = fakePlugin({
-    blackboardDarkMode: false,
-    renderMarkdownInText: false,
-  });
-  const adapter = createObsidianCommonHostAdapter(plugin, 4);
+test("the blackboard flag is read live from the current settings object", () => {
+  const plugin = fakePlugin({ blackboardDarkMode: false });
+  const adapter = createObsidianCommonHostAdapter(plugin, 5);
 
   assert.equal(adapter.isBlackboardModeEnabled(), false);
-  assert.equal(adapter.isMarkdownTextRenderingEnabled(), false);
-
   plugin.settings.blackboardDarkMode = true;
   assert.equal(adapter.isBlackboardModeEnabled(), true);
-  assert.equal(adapter.isMarkdownTextRenderingEnabled(), false);
 
   // settings reloads replace the whole object; the adapter must follow
-  plugin.settings = { blackboardDarkMode: false, renderMarkdownInText: true };
+  plugin.settings = { blackboardDarkMode: false };
   assert.equal(adapter.isBlackboardModeEnabled(), false);
-  assert.equal(adapter.isMarkdownTextRenderingEnabled(), true);
 });
 
-test("render flags are strict booleans even for malformed settings", () => {
+test("the blackboard flag is a strict boolean even for malformed settings", () => {
   const adapter = createObsidianCommonHostAdapter(
-    fakePlugin({ blackboardDarkMode: "yes", renderMarkdownInText: undefined }),
-    4,
+    fakePlugin({ blackboardDarkMode: "yes" }),
+    5,
   );
   assert.equal(adapter.isBlackboardModeEnabled(), false);
-  assert.equal(adapter.isMarkdownTextRenderingEnabled(), false);
 });
 
 test("adapter no longer exposes an accent colour (protocol 4)", () => {
-  const adapter = createObsidianCommonHostAdapter(fakePlugin({}), 4);
+  const adapter = createObsidianCommonHostAdapter(fakePlugin({}), 5);
   assert.equal("getAccentColor" in adapter, false);
+});
+
+test("adapter no longer exposes a Markdown-text flag (protocol 5)", () => {
+  const adapter = createObsidianCommonHostAdapter(
+    fakePlugin({ renderMarkdownInText: true }),
+    5,
+  );
+  assert.equal("isMarkdownTextRenderingEnabled" in adapter, false);
 });

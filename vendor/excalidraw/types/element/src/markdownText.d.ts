@@ -2,11 +2,14 @@
  * KuszCanvas: pure Markdown parser for text elements.
  *
  * Parses the inline and line-block Markdown subset that text elements render
- * on canvas: `**`/`__` bold, `*`/`_` italic, `~~` strike, `==` highlight,
- * `<u>…</u>` underline, `` ` `` code and `\` escapes; and per line
- * `-`/`*`/`+` bullets, `1.`/`1)` ordered items, `>` quotes and GFM tables.
- * Headings, horizontal rules, fenced code and Obsidian `#tags` render
- * literally (Obsidian indexes tags itself).
+ * on canvas: `~~` strike, `==` highlight, `` ` `` code and `\` escapes; and
+ * per line `-`/`*`/`+` bullets, `1.`/`1)` ordered items, `>` quotes and GFM
+ * tables. Headings, horizontal rules, fenced code and Obsidian `#tags`
+ * render literally (Obsidian indexes tags itself).
+ *
+ * Bold, italic and underline are not Markdown: they are JSON ranges on the
+ * element (`textFormats.ts`), merged into the runs' styles by the layout
+ * (`withTextFormatFlags`). `**`, `*`, `_` and `<u>` render as typed.
  *
  * Every character of a parsed string belongs to exactly one run; markers the
  * parser consumes are `hidden` runs, so callers can map source offsets to
@@ -86,6 +89,12 @@ export declare const PLAIN_MARKDOWN_STYLE: Readonly<{
     highlight: boolean;
     code: boolean;
 }>;
+/**
+ * `style` with the text-format flags added (`TEXT_FORMAT_FLAGS` in
+ * `textFormats.ts`: bold 1, italic 2, underline 4). Cached, so equal styles
+ * stay identical objects.
+ */
+export declare const withTextFormatFlags: (style: MarkdownInlineStyle, formatFlags: number) => MarkdownInlineStyle;
 /**
  * Parses inline Markdown in `text` (which may span several lines of one
  * paragraph) into runs that cover every character once.

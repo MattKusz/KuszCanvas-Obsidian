@@ -113,6 +113,7 @@ export declare const actionToggleLinearEditor: {
             currentItemStickynoteBackgroundColor: string;
             currentItemBackgroundColor: string;
             currentItemFillStyle: import("@excalidraw/element/types").ExcalidrawElement["fillStyle"];
+            currentItemBlackboardSolid: boolean;
             currentItemStrokeWidth: number | undefined;
             currentItemStrokeWidthKey: import("@excalidraw/common").StrokeWidthKey;
             currentItemStrokeStyle: import("@excalidraw/element/types").ExcalidrawElement["strokeStyle"];
@@ -754,6 +755,7 @@ export declare const actionTogglePolygon: {
             verticalAlign: import("@excalidraw/element/types").VerticalAlign;
             containerId: import("@excalidraw/element/types").ExcalidrawTextContainer["id"] | null;
             originalText: string;
+            textFormats?: import("@excalidraw/element").TextFormats;
             autoResize: boolean;
             lineHeight: number & {
                 _brand: "unitlessLineHeight";

@@ -479,6 +479,7 @@ export declare class Renderer {
             verticalAlign: import("@excalidraw/element/types").VerticalAlign;
             containerId: import("@excalidraw/element/types").ExcalidrawTextContainer["id"] | null;
             originalText: string;
+            textFormats?: import("@excalidraw/element").TextFormats;
             autoResize: boolean;
             lineHeight: number & {
                 _brand: "unitlessLineHeight";

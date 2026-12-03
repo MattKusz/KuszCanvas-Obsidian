@@ -1,4 +1,5 @@
 import type { MarkdownMeasure, MarkdownTextLayout } from "./markdownTextLayout";
+import type { TextFormats } from "./textFormats";
 import type { FontString } from "./types";
 /** First and last source line (0-based, inclusive). */
 export type SourceLineRange = Readonly<{
@@ -16,6 +17,8 @@ export type MarkdownLivePreviewOptions = Readonly<{
     measure: MarkdownMeasure;
     /** source lines drawn raw */
     revealed: SourceLineRange;
+    /** bold/italic/underline ranges of `sourceText` */
+    formats?: TextFormats;
 }>;
 /**
  * Lays the edited text out for the live preview: one line per visual line,

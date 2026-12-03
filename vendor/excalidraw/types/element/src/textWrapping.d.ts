@@ -1,3 +1,4 @@
+import type { TextFormats } from "./textFormats";
 import type { RenderEnvironment } from "./renderEnvironment";
 import type { FontString } from "./types";
 /**
@@ -18,7 +19,9 @@ export declare const parseTokens: (line: string) => string[];
  * This is a convenience adapter over `getWrappedTextLines()` for call sites
  * that only need the rendered wrapped string and not the source offsets.
  */
-export declare const wrapText: (text: string, font: FontString, maxWidth: number, env?: RenderEnvironment) => string;
+export declare const wrapText: (text: string, font: FontString, maxWidth: number, env?: RenderEnvironment, 
+/** KuszCanvas: the text's bold/italic/underline ranges (index `text`) */
+formats?: TextFormats) => string;
 /**
  * A single rendered visual line produced from the original text.
  *
@@ -37,4 +40,6 @@ export type WrappedTextLine = {
  * This is the source-of-truth wrapping pipeline for callers that need more than the
  * final wrapped string, for example caret placement or future editor/rich-text mapping.
  */
-export declare const getWrappedTextLines: (text: string, font: FontString, maxWidth: number, env?: RenderEnvironment) => WrappedTextLine[];
+export declare const getWrappedTextLines: (text: string, font: FontString, maxWidth: number, env?: RenderEnvironment, 
+/** KuszCanvas: the text's bold/italic/underline ranges (index `text`) */
+formats?: TextFormats) => WrappedTextLine[];

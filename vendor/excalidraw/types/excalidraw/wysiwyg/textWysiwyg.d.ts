@@ -1,4 +1,5 @@
 import type { ExcalidrawTextElement } from "@excalidraw/element/types";
+import type { TextFormatRange } from "@excalidraw/element";
 import type App from "../components/App";
 /**
  * How much further than the browser's caret reveal the canvas pans, in
@@ -14,10 +15,14 @@ export declare const textWysiwyg: ({ onChange, onSubmit, getViewportCoords, elem
      * Note: `text`, which can be wrapped and therefore different from `originalText`,
      *       is derived from `originalText`
      */
-    onChange?: (nextOriginalText: string) => void;
+    onChange?: (data: {
+        nextOriginalText: string;
+        textFormats: TextFormatRange[];
+    }) => void;
     onSubmit: (data: {
         viaKeyboard: boolean;
         nextOriginalText: string;
+        textFormats: TextFormatRange[];
     }) => void;
     getViewportCoords: (x: number, y: number) => [number, number];
     element: ExcalidrawTextElement;

@@ -1,11 +1,14 @@
 import type { RenderEnvironment } from "./renderEnvironment";
+import type { TextFormats } from "./textFormats";
 import type { FontString, ExcalidrawTextElement } from "./types";
 export declare const measureText: (text: string, font: FontString, lineHeight: ExcalidrawTextElement["lineHeight"], env?: RenderEnvironment, 
 /**
  * KuszCanvas: the unwrapped text `text` was wrapped from, so Markdown
  * measuring tells wrapped tails from new list items. Optional.
  */
-sourceText?: string) => {
+sourceText?: string, 
+/** KuszCanvas: bold/italic/underline ranges (index `sourceText ?? text`) */
+formats?: TextFormats) => {
     width: number;
     height: number;
 };

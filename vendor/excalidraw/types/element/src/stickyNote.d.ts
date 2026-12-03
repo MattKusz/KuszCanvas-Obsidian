@@ -1,6 +1,7 @@
 import type { Radians } from "@excalidraw/math";
 import type { RenderEnvironment } from "./renderEnvironment";
 import type { Scene } from "./Scene";
+import type { TextFormats } from "./textFormats";
 import type { VerticalResizeAnchor } from "./sizeHelpers";
 import type { TransformHandleDirection } from "./transformHandles";
 import type { ElementsMap, ExcalidrawElement, ExcalidrawStickyNoteElement, ExcalidrawTextElement, NonDeletedExcalidrawElement } from "./types";
@@ -171,6 +172,11 @@ export type StickyNoteLayoutAnchor = VerticalResizeAnchor;
 export type StickyNoteLayoutOpts = {
     /** unwrapped text to lay out; defaults to the label's `originalText` */
     originalText?: string;
+    /**
+     * KuszCanvas: bold/italic/underline ranges over `originalText`; omitted =
+     * the label's own when laying out its `originalText`, none otherwise
+     */
+    textFormats?: TextFormats;
     /**
      * absolute base-height intent — the gesture-start value to preserve, or the
      * height a resize asked for. Omitted = keep the note's live `baseHeight`
